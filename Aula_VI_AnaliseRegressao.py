@@ -154,7 +154,7 @@ df2 = df_corrupcao_dummies[['regiao_numerico','fitted']].groupby(['regiao_numeri
 x = df2['regiao_numerico']
 y = df2['fitted']
 
-tck = interpolate.splrep(x, y, k=2)
+tck = interpolate.splrep(x, y, k=2) 
 xnew = np.arange(1,5,0.1) 
 ynew = interpolate.splev(xnew, tck, der=0)
 
